@@ -3,7 +3,8 @@ import pandas as pd
 import pickle
 
 with open("hpm.pkl", "rb") as file:
-     pickle.dump(model, file)
+      model = pickle.load(file)
+     
 
 st.set_page_config(
     page_title="House Price Prediction App",
